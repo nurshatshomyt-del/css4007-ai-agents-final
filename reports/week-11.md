@@ -2,28 +2,28 @@
 
 ## Completed Work
 
-TODO
+The planned milestone was environment setup and initial LLM integration. The available Git history does not contain a separate student commit for this week.
 
 ## Important Commits
 
-TODO
+No student implementation commit is recorded for this week.
 
 ## Current Functionality
 
-TODO
+The repository contains the starter structure and the project proposal.
 
 ## Problems Encountered
 
-TODO
+The application requires a model interface that can return both text and structured tool calls.
 
 ## Solutions
 
-TODO
+The implementation approach uses the OpenAI JavaScript SDK and a configurable model client. The implementation was committed later, on 2026-12-21.
 
 ## What I Learned
 
-TODO
+Keeping model communication behind a separate module makes the agent easier to test and maintain.
 
 ## Next Week
 
-TODO
+Continue with model integration and core academic functions.

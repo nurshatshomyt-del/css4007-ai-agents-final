@@ -11,7 +11,8 @@
     "proposal": "node scripts/validate-proposal.mjs",
     "report": "node scripts/validate-weekly-report.mjs",
     "activity": "node scripts/analyze-commits.mjs",
-    "grade": "node scripts/evaluate-progress.mjs"
+    "grade": "node scripts/evaluate-progress.mjs",
+    "start": "node src/cli.mjs"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
